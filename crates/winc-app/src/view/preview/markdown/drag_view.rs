@@ -343,7 +343,7 @@ fn draw_card_items(
                 radius,
             } => frame.rect_clipped(at(rect), *radius, *color, clip),
             Item::Corners { rect, color, radii } => {
-                frame.rect_corners(at(rect), *radii, *color, clip);
+                frame.rect_clipped(at(rect), *radii, *color, clip);
             }
             Item::Path {
                 strokes,

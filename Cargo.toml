@@ -177,3 +177,8 @@ opt-level = 2
 
 [profile.release.package.encoding_rs]
 opt-level = 2
+
+# Linux 的窗口圆角需要 cpui-render 的 Wayland 透明呈现和 `Frame::mask_corners`，二者还只在
+# DEEIX-AI/cpui#358 的分支上；该 PR 合并并发布后删除本节，改为直接依赖新版本。
+[patch.crates-io]
+cpui-render = { git = "https://github.com/flyewic/cpui", rev = "b86f4eb13e264149654aec9bfdc1d303be26ee84" }
